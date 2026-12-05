@@ -1,0 +1,8 @@
+1. alma,5
+8. körte,8
+9. szilva,9
+11. narancs,103
+5. cseresznye,77
+7. szőlő,56
+2. citrom,48
+4. bodza,20

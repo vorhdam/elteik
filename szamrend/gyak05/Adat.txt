@@ -1,0 +1,6 @@
+Szám,Szöveg,Még egy szám
+1,Teszt,8
+2,Még,9
+10,Pont,89
+7,Összeg,411
+156,Minden,837

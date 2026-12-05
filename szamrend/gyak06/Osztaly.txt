@@ -1,0 +1,5 @@
+Kis András,1.008,8
+Nagy Béla,1.003,10
+Kovács Cecil,2.002,9
+Faragó Dénes,1.004,11
+Bognár Emília,2.005,12

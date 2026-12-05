@@ -1,0 +1,135 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "always"
+  },
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "material-icon-theme.activeIconPack": "react",
+  "material-icon-theme.folders.associations": {
+    "funcprog": "functions",
+    "improg": "src",
+    "progalap": "home",
+    "szamrend": "linux",
+  },
+  "material-icon-theme.folders.customClones": [
+    {
+      "name": "gyak01",
+      "base": "folder",
+      "color": "#ef5350",
+      "lightColor": "#d32f2f",
+      "folderNames": ["gyak01", "gyak01-opc"]
+    },
+    {
+      "name": "gyak02",
+      "base": "folder",
+      "color": "#ff5252",
+      "lightColor": "#d50000",
+      "folderNames": ["gyak02", "gyak02-opc"]
+    },
+    {
+      "name": "gyak03",
+      "base": "folder",
+      "color": "#ff7043",
+      "lightColor": "#f4511e",
+      "folderNames": ["gyak03", "gyak03-opc"]
+    },
+    {
+      "name": "gyak04",
+      "base": "folder",
+      "color": "#ff9800",
+      "lightColor": "#f57c00",
+      "folderNames": ["gyak04", "gyak04-opc"]
+    },
+    {
+      "name": "gyak05",
+      "base": "folder",
+      "color": "#ffc107",
+      "lightColor": "#ffa000",
+      "folderNames": ["gyak05", "gyak05-opc"]
+    },
+    {
+      "name": "gyak06",
+      "base": "folder",
+      "color": "#ffeb3b",
+      "lightColor": "#fbc02d",
+      "folderNames": ["gyak06", "gyak06-opc"]
+    },
+    {
+      "name": "gyak07",
+      "base": "folder",
+      "color": "#d4e157",
+      "lightColor": "#afb42b",
+      "folderNames": ["gyak07", "gyak07-opc"]
+    },
+    {
+      "name": "gyak08",
+      "base": "folder",
+      "color": "#9ccc65",
+      "lightColor": "#7cb342",
+      "folderNames": ["gyak08", "gyak08-opc"]
+    },
+    {
+      "name": "gyak09",
+      "base": "folder",
+      "color": "#66bb6a",
+      "lightColor": "#388e3c",
+      "folderNames": ["gyak09", "gyak09-opc"]
+    },
+    {
+      "name": "gyak10",
+      "base": "folder",
+      "color": "#26a69a",
+      "lightColor": "#00796b",
+      "folderNames": ["gyak10", "gyak10-opc"]
+    },
+    {
+      "name": "gyak11",
+      "base": "folder",
+      "color": "#26c6da",
+      "lightColor": "#0097a7",
+      "folderNames": ["gyak11", "gyak11-opc"]
+    },
+    {
+      "name": "gyak12",
+      "base": "folder",
+      "color": "#42a5f5",
+      "lightColor": "#1976d2",
+      "folderNames": ["gyak12", "gyak12-opc"]
+    },
+    {
+      "name": "gyak13",
+      "base": "folder",
+      "color": "#5c6bc0",
+      "lightColor": "#303f9f",
+      "folderNames": ["gyak13", "gyak13-opc"]
+    },
+    {
+      "name": "gyak14",
+      "base": "folder",
+      "color": "#7e57c2",
+      "lightColor": "#512da8",
+      "folderNames": ["gyak14", "gyak14-opc"]
+    },
+    {
+      "name": "gyak15",
+      "base": "folder",
+      "color": "#ab47bc",
+      "lightColor": "#7b1fa2",
+      "folderNames": ["gyak15", "gyak15-opc"]
+    },
+    {
+      "name": "gyak16",
+      "base": "folder",
+      "color": "#ec407a",
+      "lightColor": "#c2185b",
+      "folderNames": ["gyak16", "gyak16-opc"]
+    },
+    {
+      "name": "beads",
+      "base": "upload",
+      "color": "#676767",
+      "lightColor": "#000000",
+      "folderNames": ["bead01", "bead02", "bead03", "bead04", "bead05"]
+    },
+  ]
+}

@@ -1,0 +1,16 @@
+# C# Programok
+bin
+obj
+*csproj
+
+# C Programok
+*.o
+*.exe
+*.out
+
+# Archívumok
+*.zip
+*.tar
+
+# Dokumentumok
+*.docx

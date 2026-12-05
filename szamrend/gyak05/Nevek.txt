@@ -1,0 +1,5 @@
+András,2
+Cecil,3
+Béla,5
+Dénes,8
+Emil,11
