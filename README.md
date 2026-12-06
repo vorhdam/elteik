@@ -2,11 +2,16 @@
 
 Ide töltöm fel az előadások (ha bejárok) és a gyakorlatok kódjait. Ha szükséged van valamelyik óra kódjára, nyugodtan töltsd le. Ha találsz hibát, akkor szólj vagy csinálj egy PR-t. Köszi, puszi.
 
+## Felelősség kizárás
+
+A beadandóimat TILOS lemásolnod. Elemeket felhasználhatsz belőle, de kérlek NE vidd túlzásba, mert mindketten beszopjuk.
+Nézd meg a [License](https://github.com/vorhdam/elteik/blob/main/LICENSE)-t több infóért.
+
 ## Tantárgyak
 
 Milyen tananyagokat találsz itt?
 
-- [**Funkcionális Programozás**](//https://github.com/vorhdam/elteik/tree/main/funcprog)
+- [**Funkcionális Programozás**](https://github.com/vorhdam/elteik/tree/main/funcprog)
 - [**Imperatív programozás**](https://github.com/vorhdam/elteik/tree/main/improg)
 - [**Programozási Alapok**](https://github.com/vorhdam/elteik/tree/main/progalap)
 - [**Számítógépes rendszerek**](https://github.com/vorhdam/elteik/tree/main/szamrend)
