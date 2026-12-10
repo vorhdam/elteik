@@ -13,6 +13,7 @@ Milyen tananyagokat találsz itt?
 
 - [**Funkcionális Programozás**](https://github.com/vorhdam/elteik/tree/main/funcprog)
 - [**Imperatív programozás**](https://github.com/vorhdam/elteik/tree/main/improg)
+- [**Matematikai Alapok**](https://github.com/vorhdam/elteik/tree/main/matalap)
 - [**Programozási Alapok**](https://github.com/vorhdam/elteik/tree/main/progalap)
 - [**Számítógépes rendszerek**](https://github.com/vorhdam/elteik/tree/main/szamrend)
 
